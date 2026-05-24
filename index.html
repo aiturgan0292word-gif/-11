@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Великолепный Век | Династия Османов</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<button onclick="document.getElementById('bg-music').play(); enterGame();">
+ 
+</button>
+
+<button onclick="goHome()">
+    
+</button>
+
+
+<audio id="bg-music">
+    <source src="./assets/assets.22/Music1.mp3" type="audio/mpeg">
+</audio>
+
+
+<div id="intro">
+
+    <div class="door left-door"></div>
+    <div class="door right-door"></div>
+
+    <div class="intro-text">
+        Великолепный Век
+    </div>
+
+</div>
+
+
+<header class="header">
+    <nav>
+        <div class="logo">
+            Magnificent Century
+        </div>
+
+        <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="game.html">Игра</a></li>
+            <li><a href="#">Галерея</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>Эпоха Султана Сулеймана</h1>
+        <p>Величие, любовь и интриги великой империи</p>
+        <button id="explore-btn">Узнать больше</button>
+    </div>
+
+</section>
+
+<section class="characters">
+
+    <h2>Главные герои</h2>
+
+    <div class="character-grid">
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Sultan.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Султан Сулейман</h3>
+                <p>Правитель Османской империи</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/hurrem.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Хюррем Султан</h3>
+                <p>Хасеки Хюррем Султан</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Ibrahim.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Ибрагим Паша</h3>
+                <p>Великий визирь</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Mustafa.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Шехзаде Мустафа</h3>
+                <p>Наследник престола</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Mihrimah.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Михримах Султан</h3>
+                <p>Дочь султана</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Mahidevran.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Махидевран Султан</h3>
+                <p>Наложница повелителя</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Hatice.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Хатидже Султан</h3>
+                <p>Османская принцесса</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Gulfem.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Гульфем Султан</h3>
+                <p>Наложница повелителя</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Mehmed.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Шехзаде Мехмед</h3>
+                <p>Наследник престола</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Selim.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Шехзаде Селим</h3>
+                <p>Наследник престола</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Bayezid.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Шехзаде Баязид</h3>
+                <p>Наследник престола</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Cihangir.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Шехзаде Джихангир</h3>
+                <p>Наследник престола</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="./assets/Valide.jpg">
+            </div>
+            <div class="card-content">
+                <h3>Валиде Султан</h3>
+                <p>Мать султана</p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+<section class="video">
+    <h2>Трейлер</h2>
+
+    <iframe 
+        width="800" 
+        height="450"
+        src="https://www.youtube.com/embed/bhrbafCi3hA"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+
+</section>
+
+</main>
+
+<script src="main.js"></script>
+
+</body>
+</html>

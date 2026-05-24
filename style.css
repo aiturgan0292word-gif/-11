@@ -1,0 +1,252 @@
+:root {
+    --gold: #d4af37;
+    --card-bg: #151922;
+    --white: #f4f4f4;
+    --gray: #b8b8b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Times New Roman', serif;
+    color: white;
+    overflow-x: hidden;
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)),
+        url("./assets/palace.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#intro {
+    position: fixed;
+    inset: 0;
+    background: black;
+    z-index: 9999;
+    overflow: hidden;
+}
+
+.door {
+    position: absolute;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    background: #2b1d0e;
+    transition: transform 2.5s ease-in-out;
+}
+
+.left-door {
+    left: 0;
+    border-right: 3px solid var(--gold);
+}
+
+.right-door {
+    right: 0;
+    border-left: 3px solid var(--gold);
+}
+
+.open .left-door {
+    transform: translateX(-100%);
+}
+
+.open .right-door {
+    transform: translateX(100%);
+}
+
+.intro-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: var(--gold);
+    font-size: 60px;
+    letter-spacing: 4px;
+
+    text-shadow: 0 0 20px var(--gold);
+}
+
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    padding: 20px 5%;
+    background: rgba(0, 0, 0, 0.85);
+    border-bottom: 1px solid var(--gold);
+    backdrop-filter: blur(8px);
+}
+
+.header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 1.7rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.header ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+.header a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    height: 100vh;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+        url("./assets/palace.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    color: var(--gold);
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+}
+
+#explore-btn {
+    padding: 14px 35px;
+    border: 2px solid var(--gold);
+    background: transparent;
+    color: var(--gold);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#explore-btn:hover {
+    background: var(--gold);
+    color: black;
+}
+
+.characters {
+    padding: 100px 5%;
+}
+
+.characters h2 {
+    font-size: 3rem;
+    color: var(--gold);
+    margin-bottom: 50px;
+}
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-img-wrapper {
+    height: 340px;
+    overflow: hidden;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.video {
+    padding: 80px 0;
+}
+
+.video h2 {
+    color: var(--gold);
+    font-size: 3rem;
+    margin-bottom: 40px;
+}
+
+.video iframe {
+    width: 90%;
+    height: 600px;
+    border-radius: 20px;
+}
+
+
+h1 {
+    margin-top: 40px;
+    font-size: 40px;
+    color: var(--gold);
+}
+
+#story {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(212,175,55,0.3);
+    border-radius: 15px;
+}
+
+button {
+    margin: 10px;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: var(--gold);
+    color: black;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+a:hover {
+    color: white;
+}
